@@ -9,3 +9,5 @@
 | Review Android developing| April 7, 2017 |
 | UI Design for Android | April 8, 2017 |
 | Developing Android login, register | April 10, 2017 |
+
+* **Plans are subject to change**
